@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mehebubhasanshimul-official-portfol.vercel.app/sitemap.xml
